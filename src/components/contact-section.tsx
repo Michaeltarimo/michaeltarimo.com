@@ -44,7 +44,7 @@ export default function ContactSection() {
                 href={`mailto:${email}`}
                 className={cn("px-5 py-3 text-sm w-full justify-center break-all sm:break-normal", siteTheme.outlineBtn)}
               >
-                <Mail className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+                <Mail className="w-4 h-4 text-[#1c1916] dark:text-[#f7f3ec]" />
                 {email}
               </a>
             </div>

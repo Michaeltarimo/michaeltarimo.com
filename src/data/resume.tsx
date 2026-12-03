@@ -15,6 +15,7 @@ export type Project = {
     icon: React.ReactNode;
   }[];
   image?: string;
+  imagePosition?: string;
   video?: string;
   images?: string[];
   themeColor?: string;
@@ -30,9 +31,9 @@ export const DATA = {
   description:
     "Medical doctor and full-stack developer based in Tanzania. I design and ship modern web apps for clients while pursuing advanced professional training. Open to freelance work, collaborations, and meaningful projects.",
   summary:
-    "Before I ever wore a white coat, I was already building websites, teaching web design, and exploring blockchain and game development. I earned my [medical degree at MUHAS](/#education), completed hospital rotations across Tanzania, and led health outreach programs that showed me where healthcare and technology collide.\n\nI taught myself software development to solve those problems — founding [Rezour](https://rezour.com) for clinical research automation and [Seedbase Africa](https://seedbase.africa) for startup empowerment. After my clinical postings wrapped up in mid-2025, I continued building for clients: custom cake-ordering platforms, social media agency sites, AI-powered tools, and more.\n\nI'm currently finishing advanced professional training and **open to freelance projects, client work, and collaborations**. Whether you need a polished website, a full-stack app, or health-tech consulting — [let's talk](/#contact).",
+    "Before I ever wore a white coat, I was already building websites, teaching web design, and exploring blockchain and game development. I earned my [medical degree at MUHAS](/#education), completed hospital rotations across Tanzania, and led health outreach programs that showed me where healthcare and technology collide.\n\nI taught myself software development to solve those problems — founding [Rezour](https://rezour.com) for clinical research automation and [Seedbase Africa](https://seedbase.africa) for startup empowerment. After my clinical postings wrapped up in mid-2025, I continued building for clients: custom cake-ordering platforms, social media agency sites, AI-powered tools, and more.\n\nRight now I am building [Genesis](/#now), a personal assistant for my own work, and [Genesis Clinical](/#now), decision support that stands beside the clerkship. The decision stays with the doctor.",
   tagline: "Doctor. Developer. Explorer.",
-  avatarUrl: "/michael.png",
+  avatarUrl: "/michael-cartoon.jpg",
   skillGroups: [
     {
       group: "Frontend",
@@ -239,7 +240,7 @@ export const DATA = {
     { href: "/blog", icon: NotebookIcon, label: "Blog" },
   ],
   contact: {
-    email: "michaeltarimo4@gmail.com",
+    email: "hello@michaeltarimo.com",
     tel: "+255767644497",
     social: {
       GitHub: {
@@ -281,16 +282,16 @@ export const DATA = {
 
   work: [
     {
-      company: "Freelance & Client Work",
+      company: "Hospital",
       href: "https://michaeltarimo.com/#projects",
-      badges: ["Open"],
-      location: "Remote · Tanzania",
-      title: "Full-Stack Developer & Consultant",
-      logoUrl: "/michael.png",
+      badges: [],
+      location: "Tanzania",
+      title: "Medical Doctor, Full-Stack Developer & Consultant",
+      logoUrl: "/michael-cartoon.jpg",
       start: "July 2025",
       end: "Present",
       description:
-        "Building modern web applications for clients across Tanzania and beyond — from custom business websites and e-commerce flows to AI-powered SaaS platforms. Recent work includes Cheryl's Cakes, Social Bean, and Hashly.ai. Available for new projects and collaborations."
+        "Practising medicine in hospital, and building software as a full-stack developer and consultant."
     },
     {
       company: "Seedbase",
@@ -456,6 +457,39 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Genesis",
+      href: "/#now",
+      dates: "Dec 2026 - Present",
+      active: true,
+      themeColor: "from-zinc-900",
+      bgColor: "bg-zinc-50",
+      description:
+        "A personal assistant for my own work. A request is routed to code, to research, or to a conversation. It asks before it writes or runs anything, and it keeps a record of what it did.",
+      technologies: ["Python", "Claude"],
+      links: [],
+      image: "/genesis.jpg",
+      imagePosition: "object-[center_72%]",
+    },
+    {
+      title: "Genesis Clinical",
+      href: "https://trygenesis.app",
+      dates: "Dec 2026 - Present",
+      active: true,
+      themeColor: "from-stone-900",
+      bgColor: "bg-[#f7f3ec]",
+      description:
+        "Decision support for the clerkship. The doctor writes the note. The library is searched first, a medicine is named only when the clinic has it, and the brief can be opened and corrected. The decision stays with the doctor. The patient’s name stays on that computer.",
+      technologies: ["Next.js", "TypeScript", "TailwindCSS", "SQLCipher"],
+      links: [
+        {
+          type: "Website",
+          href: "https://trygenesis.app",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/genesis-clinical.png",
+    },
+    {
       title: "Cheryl's Cakes",
       href: "https://cherylscakes.vercel.app",
       dates: "Jan 2026 - Present",
@@ -479,56 +513,6 @@ export const DATA = {
         },
       ],
       image: "/cherylscakes.png",
-    },
-    {
-      title: "Social Bean",
-      href: "https://socialbean.vercel.app",
-      dates: "Dec 2025 - Present",
-      active: true,
-      themeColor: "from-yellow-400",
-      bgColor: "bg-yellow-50",
-      description:
-        "Built a modern landing page and platform showcase for a professional social media management agency — animated dashboards, multi-platform features, client stats, and a polished conversion-focused design.",
-      technologies: [
-        "Next.js",
-        "TypeScript",
-        "TailwindCSS",
-        "Framer Motion",
-        "Vercel",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://socialbean.vercel.app",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/socialbean.png",
-    },
-    {
-      title: "Hashly.ai",
-      href: "https://hashly.vercel.app",
-      dates: "Nov 2025 - Present",
-      active: true,
-      themeColor: "from-neutral-900",
-      bgColor: "bg-neutral-50",
-      description:
-        "Developed the frontend for an AI-powered social media co-pilot built on Supabase and Next.js — features, pricing, blog, and auth-ready starter architecture.",
-      technologies: [
-        "Next.js",
-        "TypeScript",
-        "Supabase",
-        "TailwindCSS",
-        "Vercel",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://hashly.vercel.app",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/hashly.png",
     },
     {
       title: "Seedbase",

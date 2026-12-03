@@ -45,7 +45,7 @@ export default async function BlogPage() {
                 <div className="flex flex-wrap gap-2 items-center mt-1">
                   <span className="text-xs text-neutral-500">{latest.metadata.publishedAt}</span>
                   {latest.metadata.tags && Array.isArray(latest.metadata.tags) && latest.metadata.tags.map((tag: string) => (
-                    <Badge key={tag} className="bg-green-100 text-green-700 dark:bg-green-900/40 dark:text-green-300 px-2 py-0.5 text-xs font-medium">{tag}</Badge>
+                    <Badge key={tag} className="bg-[#f7f3ec] text-[#1c1916] dark:bg-stone-800 dark:text-[#f7f3ec] px-2 py-0.5 text-xs font-medium">{tag}</Badge>
                   ))}
                 </div>
               </div>
@@ -71,7 +71,7 @@ export default async function BlogPage() {
                   <div className="flex flex-wrap gap-2 items-center mt-1">
                     <span className="text-xs text-neutral-500">{post.metadata.publishedAt}</span>
                     {post.metadata.tags && Array.isArray(post.metadata.tags) && post.metadata.tags.map((tag: string) => (
-                      <Badge key={tag} className="bg-green-100 text-green-700 dark:bg-green-900/40 dark:text-green-300 px-2 py-0.5 text-xs font-medium">{tag}</Badge>
+                      <Badge key={tag} className="bg-[#f7f3ec] text-[#1c1916] dark:bg-stone-800 dark:text-[#f7f3ec] px-2 py-0.5 text-xs font-medium">{tag}</Badge>
                     ))}
                   </div>
                 </div>

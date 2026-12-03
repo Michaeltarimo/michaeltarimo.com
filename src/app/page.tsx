@@ -8,9 +8,9 @@ import Markdown from "react-markdown";
 import Hero from "@/components/Hero";
 import React from "react";
 import AvailabilityBanner from "@/components/availability-banner";
+import NowSection from "@/components/now-section";
 import AdventuresSection from "@/components/adventures-section";
 import ResearchSection from "@/components/research-section";
-import CvSection from "@/components/cv-section";
 import ContactSection from "@/components/contact-section";
 import SkillsSection from "@/components/skills-section";
 
@@ -21,12 +21,13 @@ export default function Page() {
     <main className="flex flex-col min-h-[100dvh] space-y-8 sm:space-y-10 scroll-mt-4">
       <Hero />
       <AvailabilityBanner />
+      <NowSection />
       <section id="about">
         <BlurFade delay={BLUR_FADE_DELAY * 3}>
             <h2 className="text-lg sm:text-xl font-bold text-foreground">About</h2>
         </BlurFade>
         <BlurFade delay={BLUR_FADE_DELAY * 4}>
-          <Markdown className="prose max-w-full text-pretty font-sans text-sm text-muted-foreground dark:prose-invert prose-a:text-emerald-700 dark:prose-a:text-emerald-400 prose-strong:text-foreground">
+          <Markdown className="prose max-w-full text-pretty font-sans text-sm text-muted-foreground dark:prose-invert prose-a:text-[#1c1916] dark:prose-a:text-[#f7f3ec] prose-strong:text-foreground">
             {DATA.summary}
           </Markdown>
         </BlurFade>
@@ -46,7 +47,7 @@ export default function Page() {
           <div className="prose max-w-full text-pretty font-sans text-sm text-muted-foreground dark:prose-invert mt-2 space-y-1 opacity-80">
             <div><strong>Reg. No:</strong> {DATA.registration.regNo}</div>
             <div>
-              <a href={DATA.registration.verificationUrl} target="_blank" rel="noopener noreferrer" className="text-emerald-700 dark:text-emerald-400 underline underline-offset-2">
+              <a href={DATA.registration.verificationUrl} target="_blank" rel="noopener noreferrer" className="text-[#1c1916] dark:text-[#f7f3ec] underline underline-offset-2">
                 Verify on Tanzania Health Practitioner Registration System (HPRS)
               </a>
             </div>
@@ -134,7 +135,7 @@ export default function Page() {
                   Latest work
                 </h2>
                 <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto mt-2">
-                  From bakery ordering platforms to AI-powered tools — recent client work and side projects where design, code, and real-world impact meet.
+                  Right now that is Genesis, my personal assistant, and Genesis Clinical, decision support for the clerkship. Client work follows.
                 </p>
               </div>
             </div>
@@ -153,6 +154,7 @@ export default function Page() {
                   dates={project.dates}
                   tags={project.technologies}
                   image={project.image || undefined}
+                  imagePosition={project.imagePosition}
                   video={project.video || undefined}
                   links={project.links}
                   images={project.images}
@@ -165,7 +167,6 @@ export default function Page() {
       </section>
       <AdventuresSection />
       <ResearchSection />
-      <CvSection />
       <ContactSection />
     </main>
   );

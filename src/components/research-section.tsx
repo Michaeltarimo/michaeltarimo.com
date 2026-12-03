@@ -26,7 +26,7 @@ const typeStyles = {
     label: "Research",
     icon: FlaskConical,
     accent: siteTheme.accentAlt,
-    border: "border-teal-200/60 dark:border-teal-900/40",
+    border: siteTheme.cardBorder,
     bg: siteTheme.cardBgAlt,
     dot: siteTheme.dotAlt,
     badge: siteTheme.pillAlt,
@@ -79,7 +79,7 @@ export default function ResearchSection() {
                       <div className={cn("w-2.5 h-2.5 rounded-full", style.dot)} />
                     </div>
 
-                    <Card className={cn("overflow-hidden border transition-all duration-300 hover:shadow-lg hover:border-emerald-300/60 dark:hover:border-emerald-700/40", style.border, style.bg)}>
+                    <Card className={cn("overflow-hidden border transition-all duration-300 hover:shadow-lg hover:border-[#1c1916]/30 dark:hover:border-stone-600", style.border, style.bg)}>
                       <div className="flex flex-col sm:flex-row">
                         <div className={cn("relative flex-shrink-0 sm:w-36 h-28 sm:h-auto bg-gradient-to-br p-4 flex items-center justify-center", style.accent)}>
                           <div className="absolute inset-0 bg-black/10" />

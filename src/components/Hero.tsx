@@ -17,7 +17,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative -mx-2 sm:-mx-1 md:mx-0 overflow-hidden rounded-2xl sm:rounded-3xl border border-emerald-200/40 dark:border-emerald-900/30 min-h-[420px] sm:min-h-[460px]"
+      className="relative -mx-2 sm:-mx-1 md:mx-0 overflow-hidden rounded-2xl sm:rounded-3xl border border-[#e4ddd2] dark:border-stone-800 min-h-[420px] sm:min-h-[460px]"
     >
       <GlobeBackground />
 
@@ -25,7 +25,7 @@ export default function Hero() {
         <div className="mx-auto w-full max-w-3xl flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-5 md:gap-0 md:space-x-10">
           <div className="relative flex flex-col items-center md:items-start w-full md:w-auto">
             <BlurFade delay={BLUR_FADE_DELAY}>
-              <Avatar className="size-24 sm:size-28 md:size-36 border-2 border-white/80 dark:border-neutral-800 shadow-xl relative z-10 ring-2 ring-emerald-500/30 backdrop-blur-sm">
+              <Avatar className="size-24 sm:size-28 md:size-36 border-2 border-[#fffcf8] dark:border-neutral-800 shadow-xl relative z-10 ring-2 ring-[#1c1916]/15 backdrop-blur-sm">
                 <AvatarImage alt={DATA.name} src={DATA.avatarUrl} />
                 <AvatarFallback>{DATA.initials}</AvatarFallback>
               </Avatar>
@@ -33,10 +33,10 @@ export default function Hero() {
           </div>
           <div className="flex flex-col items-center md:items-start text-center md:text-left space-y-2.5 sm:space-y-3 w-full max-w-xl min-w-0">
             <BlurFade delay={BLUR_FADE_DELAY + 0.02}>
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200/60 dark:border-emerald-800/40 bg-background/70 dark:bg-emerald-950/50 backdrop-blur-sm px-3 py-1 text-xs font-medium text-emerald-700 dark:text-emerald-300">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-[#e4ddd2] dark:border-stone-700 bg-[#fffcf8]/80 dark:bg-stone-950/70 backdrop-blur-sm px-3 py-1 text-xs font-medium text-[#1c1916] dark:text-[#f7f3ec]">
                 <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#1c1916] opacity-40" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-[#1c1916] dark:bg-[#f7f3ec]" />
                 </span>
                 Available for projects
               </div>
@@ -54,7 +54,7 @@ export default function Hero() {
                   delaySpeed={1000}
                 />
               </span>
-              <Sparkles className="text-emerald-500 w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 flex-shrink-0" aria-hidden="true" />
+              <Sparkles className="text-[#1c1916] dark:text-[#f7f3ec] w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 flex-shrink-0" aria-hidden="true" />
             </div>
             <BlurFadeText
               delay={BLUR_FADE_DELAY + 0.05}

@@ -23,7 +23,7 @@ export default function MobileTabBar() {
 
   return (
     <nav
-      className="md:hidden fixed bottom-0 inset-x-0 z-50 border-t border-emerald-200/60 dark:border-emerald-900/40 bg-background/95 backdrop-blur-xl supports-[backdrop-filter]:bg-background/80"
+      className="md:hidden fixed bottom-0 inset-x-0 z-50 border-t border-[#e4ddd2] dark:border-stone-800 bg-[#fffcf8]/95 dark:bg-stone-950/95 backdrop-blur-xl"
       style={{ paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}
       aria-label="Mobile navigation"
     >
@@ -37,7 +37,7 @@ export default function MobileTabBar() {
               className={cn(
                 "flex flex-col items-center justify-center gap-0.5 min-h-[52px] px-1 py-1.5 rounded-lg transition-colors active:scale-95",
                 active
-                  ? "text-emerald-600 dark:text-emerald-400"
+                  ? "text-[#1c1916] dark:text-[#f7f3ec]"
                   : "text-muted-foreground hover:text-foreground"
               )}
             >

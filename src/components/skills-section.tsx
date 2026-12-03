@@ -18,9 +18,9 @@ const MEDICINE_GROUPS = new Set([
 ]);
 
 const levelDot = {
-  Expert: "bg-emerald-500",
-  Proficient: "bg-teal-400",
-  Familiar: "bg-gray-400",
+  Expert: "bg-[#1c1916] dark:bg-[#f7f3ec]",
+  Proficient: "bg-[#6e655c]",
+  Familiar: "bg-stone-300",
 } as const;
 
 type Tab = "tech" | "medicine";
@@ -66,7 +66,7 @@ export default function SkillsSection() {
                 className={cn(
                   "inline-flex flex-1 sm:flex-none items-center justify-center gap-1.5 rounded-lg px-3 py-2.5 sm:py-1.5 text-sm font-medium transition-colors min-h-11 sm:min-h-0",
                   tab === "tech"
-                    ? "bg-emerald-600 text-white shadow-sm"
+                    ? "bg-[#1c1916] text-[#fffcf8] shadow-sm"
                     : "text-muted-foreground hover:text-foreground"
                 )}
               >
@@ -79,7 +79,7 @@ export default function SkillsSection() {
                 className={cn(
                   "inline-flex flex-1 sm:flex-none items-center justify-center gap-1.5 rounded-lg px-3 py-2.5 sm:py-1.5 text-sm font-medium transition-colors min-h-11 sm:min-h-0",
                   tab === "medicine"
-                    ? "bg-emerald-600 text-white shadow-sm"
+                    ? "bg-[#1c1916] text-[#fffcf8] shadow-sm"
                     : "text-muted-foreground hover:text-foreground"
                 )}
               >
@@ -89,11 +89,11 @@ export default function SkillsSection() {
             </div>
             <div className="flex flex-wrap gap-3 text-[11px] text-muted-foreground">
               <span className="flex items-center gap-1">
-                <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                <span className="w-2 h-2 rounded-full bg-[#1c1916] dark:bg-[#f7f3ec]" />
                 Expert
               </span>
               <span className="flex items-center gap-1">
-                <span className="w-2 h-2 rounded-full bg-teal-400" />
+                <span className="w-2 h-2 rounded-full bg-[#6e655c]" />
                 Proficient
               </span>
               <span className="flex items-center gap-1">
@@ -113,7 +113,7 @@ export default function SkillsSection() {
                   <button
                     type="button"
                     onClick={() => toggleGroup(group.group)}
-                    className="flex w-full items-center justify-between gap-3 px-4 py-3.5 sm:py-3 text-left hover:bg-emerald-50/50 dark:hover:bg-emerald-950/20 transition-colors min-h-[52px] active:bg-emerald-50/80"
+                    className="flex w-full items-center justify-between gap-3 px-4 py-3.5 sm:py-3 text-left hover:bg-[#f7f3ec] dark:hover:bg-stone-900 transition-colors min-h-[52px] active:bg-[#f7f3ec]"
                   >
                     <span className="font-medium text-sm">{group.group}</span>
                     <span className="flex items-center gap-2 text-xs text-muted-foreground">
@@ -124,7 +124,7 @@ export default function SkillsSection() {
                     </span>
                   </button>
                   {isOpen && (
-                    <div className="px-4 pb-3 flex flex-wrap gap-1.5 border-t border-emerald-100/80 dark:border-emerald-900/30 pt-3">
+                    <div className="px-4 pb-3 flex flex-wrap gap-1.5 border-t border-[#e4ddd2] dark:border-stone-800 pt-3">
                       {group.skills.map((skill) => (
                         <Badge
                           key={skill.label}

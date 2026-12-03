@@ -9,8 +9,8 @@ function Globe({ className }: GlobeProps) {
     <div
       className={cn(
         "aspect-square w-full max-w-[650px] rounded-full",
-        "bg-[radial-gradient(circle_at_30%_30%,rgba(52,211,153,0.35),transparent_55%),radial-gradient(circle_at_70%_60%,rgba(16,185,129,0.25),transparent_50%),radial-gradient(circle,rgba(16,185,129,0.15)_0%,transparent_70%)]",
-        "dark:bg-[radial-gradient(circle_at_30%_30%,rgba(52,211,153,0.2),transparent_55%),radial-gradient(circle_at_70%_60%,rgba(16,185,129,0.15),transparent_50%),radial-gradient(circle,rgba(16,185,129,0.1)_0%,transparent_70%)]",
+        "bg-[radial-gradient(circle_at_30%_30%,rgba(28,25,22,0.08),transparent_55%),radial-gradient(circle_at_70%_60%,rgba(110,101,92,0.12),transparent_50%),radial-gradient(circle,rgba(28,25,22,0.05)_0%,transparent_70%)]",
+        "dark:bg-[radial-gradient(circle_at_30%_30%,rgba(247,243,236,0.08),transparent_55%),radial-gradient(circle_at_70%_60%,rgba(228,221,210,0.08),transparent_50%),radial-gradient(circle,rgba(247,243,236,0.04)_0%,transparent_70%)]",
         className
       )}
       aria-hidden="true"

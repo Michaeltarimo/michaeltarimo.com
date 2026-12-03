@@ -13,13 +13,13 @@ export default function AvailabilityBanner() {
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div className="flex items-start gap-3">
             <span className="relative flex h-3 w-3 mt-1.5 flex-shrink-0">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500" />
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#1c1916] opacity-30" />
+              <span className="relative inline-flex rounded-full h-3 w-3 bg-[#1c1916] dark:bg-[#f7f3ec]" />
             </span>
             <div>
               <div className="flex items-center gap-2">
                 <p className="font-semibold text-sm sm:text-base">Open for work & collaborations</p>
-                <Sparkles className="w-4 h-4 text-emerald-500 hidden sm:block" />
+                <Sparkles className="w-4 h-4 text-[#1c1916] dark:text-[#f7f3ec] hidden sm:block" />
               </div>
               <p className="text-sm text-muted-foreground mt-0.5">
                 Freelance projects, client websites, full-stack apps, and health-tech consulting — let&apos;s build something together.

@@ -21,6 +21,7 @@ interface Props {
   tags: readonly string[];
   link?: string;
   image?: string;
+  imagePosition?: string;
   video?: string;
   images?: string[];
   links?: readonly {
@@ -35,20 +36,20 @@ interface Props {
 
 // Brand-matched card colors (base tint + hover from each project's palette)
 const projectBgColorMap: Record<string, { base: string; hover: string; proseHover: string }> = {
+  Genesis: {
+    base: "bg-zinc-50 dark:bg-zinc-900/50 border-zinc-200/70 dark:border-zinc-800",
+    hover: "hover:bg-zinc-950 hover:border-zinc-950 hover:text-zinc-50",
+    proseHover: "group-hover:text-zinc-50 group-hover:prose-p:text-zinc-200 group-hover:prose-a:text-[#f7f3ec] group-hover:prose-strong:text-white",
+  },
+  "Genesis Clinical": {
+    base: "bg-[#fffcf8] dark:bg-stone-950 border-[#e4ddd2] dark:border-stone-800",
+    hover: "hover:bg-[#1c1916] hover:border-[#1c1916] hover:text-[#f7f3ec]",
+    proseHover: "group-hover:text-[#f7f3ec] group-hover:prose-p:text-[#f7f3ec] group-hover:prose-a:text-[#f7f3ec] group-hover:prose-strong:text-white",
+  },
   "Cheryl's Cakes": {
     base: "bg-amber-50 dark:bg-amber-950/25 border-amber-200/50 dark:border-amber-900/40",
     hover: "hover:bg-amber-900 hover:border-amber-900 hover:text-amber-50",
     proseHover: "group-hover:text-amber-50 group-hover:prose-p:text-amber-50 group-hover:prose-a:text-amber-50 group-hover:prose-strong:text-amber-50",
-  },
-  "Social Bean": {
-    base: "bg-yellow-50 dark:bg-yellow-950/20 border-yellow-200/60 dark:border-yellow-900/30",
-    hover: "hover:bg-yellow-400 hover:border-yellow-400 hover:text-black",
-    proseHover: "group-hover:text-black group-hover:prose-p:text-black/80 group-hover:prose-a:text-black group-hover:prose-strong:text-black",
-  },
-  "Hashly.ai": {
-    base: "bg-neutral-50 dark:bg-neutral-900/40 border-neutral-200/60 dark:border-neutral-800",
-    hover: "hover:bg-neutral-950 hover:border-neutral-950 hover:text-white",
-    proseHover: "group-hover:text-white group-hover:prose-p:text-neutral-200 group-hover:prose-a:text-amber-400 group-hover:prose-strong:text-white",
   },
   Seedbase: {
     base: "bg-green-100 dark:bg-green-900/40",
@@ -83,9 +84,9 @@ const projectBgColorMap: Record<string, { base: string; hover: string; proseHove
 };
 
 const projectGradientMap: Record<string, string> = {
+  Genesis: "from-zinc-950 via-zinc-800 to-stone-700",
+  "Genesis Clinical": "from-[#1c1916] via-stone-800 to-stone-700",
   "Cheryl's Cakes": "from-amber-900 via-amber-800 to-stone-800",
-  "Social Bean": "from-yellow-400 via-yellow-300 to-amber-200",
-  "Hashly.ai": "from-neutral-100 via-white to-amber-100",
 };
 
 export function ProjectCard({
@@ -96,6 +97,7 @@ export function ProjectCard({
   tags,
   link,
   image,
+  imagePosition,
   video,
   images,
   links,
@@ -173,7 +175,7 @@ export function ProjectCard({
             alt={title}
             width={500}
             height={300}
-            className="h-40 w-full overflow-hidden object-cover object-top"
+            className={cn("h-40 w-full overflow-hidden object-cover object-top", imagePosition)}
             onError={() => setImageError(true)}
           />
         ) : projectGradientMap[title] ? (
