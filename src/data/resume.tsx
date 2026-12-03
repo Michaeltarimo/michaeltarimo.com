@@ -428,6 +428,15 @@ export const DATA = {
       credit: "Furtwängler Glacier · Wikimedia Commons",
     },
     {
+      title: "Climbed the Monduli Mountains",
+      location: "Monduli · 2,660m",
+      description:
+        "Climbed the tall Monduli Mountains west of Arusha, up the slopes that rise off the plains.",
+      icon: "mountain",
+      image: "/adventures/monduli.jpg",
+      credit: "Monduli Mountains · Wikimedia Commons",
+    },
+    {
       title: "Dived the Marangu Waters",
       location: "Marangu · Kilimanjaro Region",
       description:
@@ -435,6 +444,15 @@ export const DATA = {
       icon: "waves",
       image: "/adventures/marangu.jpg",
       credit: "Marangu waterfalls · Wikimedia Commons",
+    },
+    {
+      title: "Walked the Tarangire Plains",
+      location: "Tarangire National Park",
+      description:
+        "Walked the open plains of Tarangire and spent the day with the animals that live there, the baobabs standing over the grass.",
+      icon: "trees",
+      image: "/adventures/tarangire.jpg",
+      credit: "Tarangire National Park · Wikimedia Commons",
     },
     {
       title: "Makuyuni Wildlife Park",
