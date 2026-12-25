@@ -29,10 +29,10 @@ export const DATA = {
   location: "Arusha, TZ",
   locationLink: "https://maps.app.goo.gl/dS4qGRDDq3FrV8A99",
   description:
-    "Medical doctor and full-stack developer based in Tanzania. I design and ship modern web apps for clients while pursuing advanced professional training. Open to freelance work, collaborations, and meaningful projects.",
+    "Medical doctor and full-stack engineer in Tanzania. I founded Apiva and built its app, dashboards, and public site. I work on web and mobile products end to end. Open to collaborations in health-tech and product engineering.",
   summary:
-    "Before I ever wore a white coat, I was already building websites, teaching web design, and exploring blockchain and game development. I earned my [medical degree at MUHAS](/#education), completed hospital rotations across Tanzania, and led health outreach programs that showed me where healthcare and technology collide.\n\nI taught myself software development to solve those problems — founding [Rezour](https://rezour.com) for clinical research automation and [Seedbase Africa](https://seedbase.africa) for startup empowerment. After my clinical postings wrapped up in mid-2025, I continued building for clients: custom cake-ordering platforms, social media agency sites, AI-powered tools, and more.\n\nRight now I am building [Genesis](/#now), a personal assistant for my own work, and [Genesis Clinical](/#now), decision support that stands beside the clerkship. The decision stays with the doctor.",
-  tagline: "Doctor. Developer. Explorer.",
+    "Before I ever wore a white coat, I was already building on the web, teaching design, and exploring how software could move faster than paperwork. I earned my [medical degree at MUHAS](/#education), rotated through hospitals across Tanzania, and kept seeing the same gap: people who need care and systems that cannot finish the job.\n\nI am founder of **[Apiva](https://apiva.org)**, a Tanzanian dental company in Dar es Salaam. I built the patient app, clinic desk, and [apiva.org](https://apiva.org) myself. I show that work here as an example of what I can do as a full stack engineer, not as something I sell on behalf of the company.\n\nI also founded [Rezour](https://rezour.com) for clinical research automation and [Seedbase Africa](https://seedbase.africa) for founders. I am also building [Genesis](/#now) and [Genesis Clinical](/#now), tools that keep the decision with the doctor.\n\nWhen I am not at the keyboard I am on a mountain, in a national park, or back in clinic.",
+  tagline: "Doctor. Founder. Full-stack engineer.",
   avatarUrl: "/michael-cartoon.jpg",
   skillGroups: [
     {
@@ -240,7 +240,7 @@ export const DATA = {
     { href: "/blog", icon: NotebookIcon, label: "Blog" },
   ],
   contact: {
-    email: "hello@michaeltarimo.com",
+    email: "michaeltarimo4@gmail.com",
     tel: "+255767644497",
     social: {
       GitHub: {
@@ -282,16 +282,28 @@ export const DATA = {
 
   work: [
     {
+      company: "Apiva",
+      href: "https://apiva.org",
+      badges: [],
+      location: "Dar es Salaam, Tanzania",
+      title: "Founder & Lead Engineer",
+      logoUrl: "/apiva/mark.png",
+      start: "2025",
+      end: "Present",
+      description:
+        "Founded Apiva and built the product stack: Expo patient app, Next.js clinic dashboard, public marketing site, Turso and APIs on Vercel. Clinical and product direction with founding clinics in Dar es Salaam."
+    },
+    {
       company: "Hospital",
-      href: "https://michaeltarimo.com/#projects",
+      href: "https://michaeltarimo.com/#apiva",
       badges: [],
       location: "Tanzania",
-      title: "Medical Doctor, Full-Stack Developer & Consultant",
+      title: "Medical Doctor & Full-Stack Engineer",
       logoUrl: "/michael-cartoon.jpg",
       start: "July 2025",
       end: "Present",
       description:
-        "Practising medicine in hospital, and building software as a full-stack developer and consultant."
+        "Clinical practice in hospital settings alongside building Apiva and other full-stack products. Medicine and engineering on the same calendar."
     },
     {
       company: "Seedbase",
@@ -474,6 +486,44 @@ export const DATA = {
     },
   ],
   projects: [
+    {
+      title: "Apiva",
+      href: "https://apiva.org",
+      dates: "2025 - Present",
+      active: true,
+      themeColor: "from-sky-600",
+      bgColor: "bg-[#E7F2FC]",
+      description:
+        "Company I founded. **Full stack build:** Expo patient app, clinic dashboard, and [apiva.org](https://apiva.org). One clinic record from booking through follow-up. Shown here as my engineering work, not a service listing.",
+      technologies: [
+        "Expo",
+        "React Native",
+        "Next.js",
+        "TypeScript",
+        "Turso",
+        "Vercel",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://apiva.org",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Clinic",
+          href: "https://clinic.apiva.org",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "",
+      images: [
+        "/apiva/mobile1.jpg",
+        "/apiva/mobile2.jpg",
+        "/apiva/mobile3.jpg",
+        "/apiva/site-marketing-hero.png",
+        "/apiva/site-clinic-welcome.png",
+      ],
+    },
     {
       title: "Genesis",
       href: "/#now",

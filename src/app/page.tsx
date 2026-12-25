@@ -13,6 +13,7 @@ import AdventuresSection from "@/components/adventures-section";
 import ResearchSection from "@/components/research-section";
 import ContactSection from "@/components/contact-section";
 import SkillsSection from "@/components/skills-section";
+import ApivaShowcase from "@/components/apiva-showcase";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -20,6 +21,7 @@ export default function Page() {
   return (
     <main className="flex flex-col min-h-[100dvh] space-y-8 sm:space-y-10 scroll-mt-4">
       <Hero />
+      <ApivaShowcase />
       <AvailabilityBanner />
       <NowSection />
       <section id="about">
@@ -135,7 +137,7 @@ export default function Page() {
                   Latest work
                 </h2>
                 <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto mt-2">
-                  Right now that is Genesis, my personal assistant, and Genesis Clinical, decision support for the clerkship. Client work follows.
+                  Apiva is the deepest example of what I build. Other products and client work follow.
                 </p>
               </div>
             </div>
@@ -145,6 +147,7 @@ export default function Page() {
               <BlurFade
                 key={project.title}
                 delay={BLUR_FADE_DELAY * 12 + id * 0.05}
+                className={id === 0 ? "sm:col-span-2 lg:col-span-3" : undefined}
               >
                 <ProjectCard
                   href={project.href}

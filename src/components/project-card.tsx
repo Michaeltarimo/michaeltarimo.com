@@ -36,6 +36,12 @@ interface Props {
 
 // Brand-matched card colors (base tint + hover from each project's palette)
 const projectBgColorMap: Record<string, { base: string; hover: string; proseHover: string }> = {
+  Apiva: {
+    base: "bg-[#E7F2FC] dark:bg-sky-950/40 border-sky-200/70 dark:border-sky-900/50",
+    hover: "hover:bg-[#0b3050] hover:border-[#0b3050] hover:text-sky-50",
+    proseHover:
+      "group-hover:text-sky-50 group-hover:prose-p:text-sky-100 group-hover:prose-a:text-sky-50 group-hover:prose-strong:text-white",
+  },
   Genesis: {
     base: "bg-zinc-50 dark:bg-zinc-900/50 border-zinc-200/70 dark:border-zinc-800",
     hover: "hover:bg-zinc-950 hover:border-zinc-950 hover:text-zinc-50",

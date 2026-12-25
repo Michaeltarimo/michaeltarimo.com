@@ -38,7 +38,7 @@ export default function Hero() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#1c1916] opacity-40" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-[#1c1916] dark:bg-[#f7f3ec]" />
                 </span>
-                Available for projects
+                Founder, Apiva · Open to collaborate
               </div>
             </BlurFade>
             <div className="flex flex-wrap items-center gap-2 justify-center md:justify-start">
@@ -77,13 +77,19 @@ export default function Hero() {
             text={DATA.description}
           />
           <BlurFade delay={BLUR_FADE_DELAY + 0.12}>
-            <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-3 w-full sm:w-auto">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-2.5 sm:gap-3 w-full sm:w-auto">
               <Link
-                href="#projects"
+                href="#apiva"
                 className={cn("w-full sm:w-auto justify-center text-sm shadow-sm", siteTheme.primaryBtn)}
               >
-                View my work
+                Explore Apiva
                 <ArrowDown className="w-4 h-4" />
+              </Link>
+              <Link
+                href="#projects"
+                className={cn("w-full sm:w-auto justify-center text-sm", siteTheme.outlineBtn)}
+              >
+                All projects
               </Link>
               <Link
                 href="#contact"

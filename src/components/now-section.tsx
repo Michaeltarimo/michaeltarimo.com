@@ -16,7 +16,7 @@ const now = [
     role: "Decision support",
     image: "/genesis-clinical.png",
     frame: "object-top",
-    line: "Genesis Clinical stands beside the clerkship. The doctor writes the note. It searches the library first, names a medicine only when the clinic has it, and writes a brief the doctor can open and correct. The decision stays with the doctor. The patient’s name stays on that computer.",
+    line: "The brief beside the note. The library first. A medicine from the formulary. A dose copied from the table. The decision stays with the doctor. The patient’s name stays on that computer.",
   },
 ] as const;
 
@@ -25,8 +25,8 @@ export default function NowSection() {
     <section id="now" className="scroll-mt-4">
       <BlurFade delay={0.18}>
         <div className="flex items-end justify-between gap-4">
-          <h2 className="text-lg sm:text-xl font-bold text-foreground">Now</h2>
-          <p className="text-xs font-medium tracking-[0.14em] text-muted-foreground uppercase">In progress</p>
+          <h2 className="text-lg sm:text-xl font-bold text-foreground">Also building</h2>
+          <p className="text-xs font-medium tracking-[0.14em] text-muted-foreground uppercase">Side experiments</p>
         </div>
       </BlurFade>
       <div className="mt-3 grid gap-3 sm:grid-cols-2">

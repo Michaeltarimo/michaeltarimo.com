@@ -2,12 +2,13 @@
 
 import { ModeToggle } from "@/components/mode-toggle";
 import { cn } from "@/lib/utils";
-import { Briefcase, Home, Mail, NotebookIcon } from "lucide-react";
+import { Briefcase, Home, Mail, NotebookIcon, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const tabs = [
   { href: "/", label: "Home", icon: Home, hash: false },
+  { href: "/#apiva", label: "Apiva", icon: Sparkles, hash: true },
   { href: "/#projects", label: "Work", icon: Briefcase, hash: true },
   { href: "/blog", label: "Blog", icon: NotebookIcon, hash: false },
   { href: "/#contact", label: "Contact", icon: Mail, hash: true },
@@ -27,7 +28,7 @@ export default function MobileTabBar() {
       style={{ paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}
       aria-label="Mobile navigation"
     >
-      <div className="mx-auto grid max-w-lg grid-cols-5 items-end px-1 pt-1">
+      <div className="mx-auto grid max-w-lg grid-cols-6 items-end px-1 pt-1">
         {tabs.map(({ href, label, icon: Icon, hash }) => {
           const active = isActive(href.replace("/#", "/"), hash);
           return (

@@ -18,11 +18,11 @@ export default function AvailabilityBanner() {
             </span>
             <div>
               <div className="flex items-center gap-2">
-                <p className="font-semibold text-sm sm:text-base">Open for work & collaborations</p>
+                <p className="font-semibold text-sm sm:text-base">Open to collaborations</p>
                 <Sparkles className="w-4 h-4 text-[#1c1916] dark:text-[#f7f3ec] hidden sm:block" />
               </div>
               <p className="text-sm text-muted-foreground mt-0.5">
-                Freelance projects, client websites, full-stack apps, and health-tech consulting — let&apos;s build something together.
+                Full-stack apps, health-tech, and teams who want an engineer who also practises medicine.
               </p>
             </div>
           </div>

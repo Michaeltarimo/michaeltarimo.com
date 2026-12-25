@@ -26,7 +26,7 @@ export default function ContactSection() {
                 Get in touch
               </h2>
               <p className="text-muted-foreground text-sm sm:text-base max-w-lg mx-auto">
-                Open to freelance projects, client websites, full-stack apps, and health-tech consulting. Based in Arusha — happy to work remote across Tanzania and beyond.
+                Full-stack product engineering and health-tech. Based in Arusha, happy to work remote across Tanzania and beyond.
               </p>
             </div>
 
